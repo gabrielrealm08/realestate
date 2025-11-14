@@ -1,0 +1,12 @@
+Average sqm price: 172000.0
+Cheapest property price: 5544000
+Avg sqm/room of the most expensive BP apt: 25.0
+Total price of all properties: 260064000
+Condos under avg price:
+ - City: Debrecen, Price per sqm: 120000.00, Sqm: 35, Rooms: 2.00, Genre: CONDOMINIUM, TotalPrice: 5544000, AvgSqm/Room: 17.50, Floor: 0, Insulated: yes
+ - City: Kisvárda, Price per sqm: 150000.00, Sqm: 50, Rooms: 2.00, Genre: CONDOMINIUM, TotalPrice: 7500000, AvgSqm/Room: 25.00
+ - City: Nyíregyháza, Price per sqm: 150000.00, Sqm: 68, Rooms: 4.00, Genre: CONDOMINIUM, TotalPrice: 11730000, AvgSqm/Room: 17.00
+ - City: Nyíregyháza, Price per sqm: 170000.00, Sqm: 80, Rooms: 3.00, Genre: CONDOMINIUM, TotalPrice: 15640000, AvgSqm/Room: 26.67, Floor: 7, Insulated: no
+ - City: Budapest, Price per sqm: 180000.00, Sqm: 70, Rooms: 3.00, Genre: CONDOMINIUM, TotalPrice: 16380000, AvgSqm/Room: 23.33, Floor: 4, Insulated: no
+Average sqm price again: 172000.0
+Total price again: 260064000
